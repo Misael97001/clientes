@@ -1,0 +1,20 @@
+#-- MAVEN --
+target/
+
+#-- ECLIPSE 
+.settings/
+.classpath
+.project
+.factorypath
+
+#-- Intellij IDEA --
+.idea/
+*.iml
+out/
+
+#-- Vs Code --
+.vscode/
+
+#-- sitema operativo--
+.DS_Store
+Thumbs.db
